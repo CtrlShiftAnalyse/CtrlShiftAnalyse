@@ -66,13 +66,30 @@ I enjoy working at the intersection of **technology, business and analytics** �
 
 [**View project →**](https://github.com/CtrlShiftAnalyse/India-HSD-Consumption-Forecasting)
 
+
+### [Shipment Delay Prediction](https://github.com/CtrlShiftAnalyse/Shipment-Delay-Prediction)
+
+![Domain](https://img.shields.io/badge/Domain-Supply_Chain_%26_Logistics-2563EB?style=flat-square)
+![ML](https://img.shields.io/badge/Focus-Machine_Learning-15803D?style=flat-square)
+![Classification](https://img.shields.io/badge/Model-Classification-F7931E?style=flat-square)
+
+**Business challenge:** How can machine learning identify shipments at risk of delay and support proactive supply chain decisions?
+
+- Developed a binary classification approach for shipment delay prediction.
+- Evaluated Logistic Regression and Decision Tree models.
+- Assessed classification performance using ROC-AUC.
+- Translated predictive insights into actionable logistics and operational recommendations.
+
+**Tools:** Python · Pandas · Scikit-learn · Logistic Regression · Decision Tree · Jupyter
+
+[**View project →**](https://github.com/CtrlShiftAnalyse/Shipment-Delay-Prediction)
+
 ### Other selected academic work
 
 *Additional portfolio projects; public repository links will be added when published.*
 
 | Project | Business application | Methods |
 | :--- | :--- | :--- |
-| Shipment Delay Classification | Identify shipments at risk of delay | Logistic Regression, Decision Tree, ROC-AUC |
 | AI Lead Qualification & Workflow Automation | Prioritise leads and automate responses with human approval | n8n, LLMs, workflow logic |
 | Purchase Requisition & Approval Automation | Route purchase requests by approval thresholds | n8n, conditional logic |
 | CrowdStrike Quality Management Case Study | Diagnose release governance and preventive quality failures | DMAIC, SIPOC, FMEA, 5 Whys, Control Plan |
