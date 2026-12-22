@@ -67,7 +67,7 @@ I enjoy working at the intersection of **technology, business and analytics** â€
 [**View project â†’**](https://github.com/CtrlShiftAnalyse/India-HSD-Consumption-Forecasting)
 
 
-### [Shipment Delay Prediction](https://github.com/CtrlShiftAnalyse/Shipment-Delay-Prediction)
+### [Shipment Delay Prediction](https://github.com/CtrlShiftAnalyse/Supply-Chain-Delivery-Delay-Prediction)
 
 ![Domain](https://img.shields.io/badge/Domain-Supply_Chain_%26_Logistics-2563EB?style=flat-square)
 ![ML](https://img.shields.io/badge/Focus-Machine_Learning-15803D?style=flat-square)
